@@ -8,7 +8,7 @@ https://inventory-api-9iz9.onrender.com/api/products
 
 API REST para gestionar el stock de un almacén: catálogo de productos, entradas y salidas de mercancía, ajustes por recuento de inventario e historial de movimientos.
 
-Está escrita en Java 21 con JDBC y H2, sin frameworks. El servidor HTTP es el que incluye el propio JDK.
+Está escrita en Java 25 con JDBC y H2, sin frameworks. El servidor HTTP es el que incluye el propio JDK.
 
 ## Funcionalidades
 
@@ -20,7 +20,7 @@ Está escrita en Java 21 con JDBC y H2, sin frameworks. El servidor HTTP es el q
 
 ## Tecnologías
 
-- Java 21
+- Java 25
 - Maven
 - H2 (base de datos SQL embebida)
 - Jackson (JSON)
@@ -45,7 +45,7 @@ Cada petición recorre las mismas capas: controlador, servicio y repositorio. El
 
 ## Puesta en marcha
 
-Requisitos: JDK 21 y Maven 3.9 o superior.
+Requisitos: JDK 25 y Maven 3.9 o superior.
 
 ```bash
 mvn clean package

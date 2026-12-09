@@ -5,7 +5,6 @@ import com.warehouse.inventory.dto.MovementRequest;
 import com.warehouse.inventory.exception.ConflictException;
 import com.warehouse.inventory.exception.InsufficientStockException;
 import com.warehouse.inventory.exception.NotFoundException;
-import com.warehouse.inventory.exception.ValidationException;
 import com.warehouse.inventory.model.MovementType;
 import com.warehouse.inventory.model.Product;
 import com.warehouse.inventory.model.StockMovement;
